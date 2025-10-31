@@ -1,0 +1,340 @@
+{
+   "checksum": "0e032a693c018d78863d3c068c3e54cb",
+   "roots": {
+      "bookmark_bar": {
+         "children": [ {
+            "date_added": "13319820041245310",
+            "date_last_used": "0",
+            "guid": "6d398f1e-cf4b-464f-853f-fe876e8ec278",
+            "id": "6",
+            "name": "QuickRef.ME - Quick Reference Cheat Sheet",
+            "show_icon": false,
+            "source": "sync",
+            "type": "url",
+            "url": "https://quickref.me/",
+            "visit_count": 0
+         }, {
+            "date_added": "13320387769872389",
+            "date_last_used": "0",
+            "guid": "7aef84c5-1b95-4b5a-a0cc-de981e057099",
+            "id": "7",
+            "name": "Lập trình Java (Java Core) – TITV",
+            "show_icon": false,
+            "source": "sync",
+            "type": "url",
+            "url": "https://titv.vn/index.php/courses-page/lap-trinh-java-java-core/",
+            "visit_count": 0
+         }, {
+            "date_added": "13320622139730662",
+            "date_last_used": "0",
+            "guid": "f53d7eda-33be-4b1e-acde-a3541d0f9d8d",
+            "id": "8",
+            "name": "Thời Đại Hoàng Kim Của Thiên Kiếm Chap 20 Next Chap 21",
+            "show_icon": false,
+            "source": "sync",
+            "type": "url",
+            "url": "https://www.nettruyenup.com/truyen-tranh/thoi-dai-hoang-kim-cua-thien-kiem/chap-20/873186",
+            "visit_count": 0
+         }, {
+            "date_added": "13317321749636067",
+            "date_last_used": "13331584421556138",
+            "guid": "a2a0335e-3af3-4ac5-8f70-84c4da3195b7",
+            "id": "9",
+            "name": "Flixtor | Watch the Latest Movies and TV Shows for Free",
+            "show_icon": false,
+            "source": "sync",
+            "type": "url",
+            "url": "https://flixtor.video/home",
+            "visit_count": 0
+         }, {
+            "date_added": "13328642278378538",
+            "date_last_used": "0",
+            "guid": "181516dd-0c3c-45be-82cb-a6b57d52ff82",
+            "id": "10",
+            "name": "Hướng dẫn sử dụng JDBC kết nối cơ sở dữ liệu trong Java",
+            "show_icon": false,
+            "source": "sync",
+            "type": "url",
+            "url": "https://techmaster.vn/posts/36976/huong-dan-su-dung-jdbc-ket-noi-co-so-du-lieu-trong-java",
+            "visit_count": 0
+         }, {
+            "date_added": "13305480416333992",
+            "date_last_used": "0",
+            "guid": "dd8f2651-3b2a-4f43-8df9-18f30f3bbaed",
+            "id": "11",
+            "name": "ProgrammingExpert | Become A Software Engineer",
+            "show_icon": false,
+            "source": "sync",
+            "type": "url",
+            "url": "https://www.programmingexpert.io/product",
+            "visit_count": 0
+         }, {
+            "date_added": "13305558925970564",
+            "date_last_used": "0",
+            "guid": "92a05120-76aa-4f2f-8cea-23fdc1fae9b9",
+            "id": "12",
+            "name": "Khan Academy | Free Online Courses, Lessons & Practice",
+            "show_icon": false,
+            "source": "sync",
+            "type": "url",
+            "url": "https://www.khanacademy.org/",
+            "visit_count": 0
+         }, {
+            "date_added": "13308130875100061",
+            "date_last_used": "0",
+            "guid": "ba13907d-c904-4a19-8532-ee184b2ad1ac",
+            "id": "13",
+            "name": "Touch Typing Practice Online",
+            "show_icon": false,
+            "source": "sync",
+            "type": "url",
+            "url": "https://www.typingstudy.com/lesson/1/part/2",
+            "visit_count": 0
+         }, {
+            "date_added": "13309412310048295",
+            "date_last_used": "0",
+            "guid": "3e70bb4f-07a1-4a33-aaa9-ff93aa821bd9",
+            "id": "14",
+            "name": "Google Scholar",
+            "show_icon": false,
+            "source": "sync",
+            "type": "url",
+            "url": "https://scholar.google.com/",
+            "visit_count": 0
+         }, {
+            "date_added": "13312543660634988",
+            "date_last_used": "0",
+            "guid": "7b1f292a-d5a9-4dba-be0f-669ad43fef3c",
+            "id": "15",
+            "name": "Free Trial - HackerRank",
+            "show_icon": false,
+            "source": "sync",
+            "type": "url",
+            "url": "https://www.hackerrank.com/products/free-trial/",
+            "visit_count": 0
+         }, {
+            "date_added": "13314343180546223",
+            "date_last_used": "0",
+            "guid": "c0309823-7059-421c-bc4d-28a1e7e218b6",
+            "id": "16",
+            "name": "Pomodoro Timer Online - Pomofocus",
+            "show_icon": false,
+            "source": "sync",
+            "type": "url",
+            "url": "https://pomofocus.io/",
+            "visit_count": 0
+         }, {
+            "date_added": "13314962709941602",
+            "date_last_used": "0",
+            "guid": "8fecc538-e5d7-4325-b3c7-bdddb8c70508",
+            "id": "17",
+            "name": "Danh sách các khóa học lập trình tại F8 | by F8",
+            "show_icon": false,
+            "source": "sync",
+            "type": "url",
+            "url": "https://fullstack.edu.vn/courses?_type=tab",
+            "visit_count": 0
+         }, {
+            "date_added": "13315582116753480",
+            "date_last_used": "0",
+            "guid": "b07c3d02-9b95-410c-8e7d-40634ddfb19b",
+            "id": "18",
+            "name": "Khóa học Nhập môn Word cùng Gitiho",
+            "show_icon": false,
+            "source": "sync",
+            "type": "url",
+            "url": "https://gitiho.com/course/default_studying/nhap-mon-word-cung-gitiho",
+            "visit_count": 0
+         }, {
+            "date_added": "13316500093408911",
+            "date_last_used": "0",
+            "guid": "25aaa1e9-fb78-499f-a550-a7f140714b71",
+            "id": "19",
+            "name": "Wallpaperflare - Beautiful HD wallpapers free download",
+            "show_icon": false,
+            "source": "sync",
+            "type": "url",
+            "url": "https://www.wallpaperflare.com/",
+            "visit_count": 0
+         }, {
+            "date_added": "13316542889426248",
+            "date_last_used": "0",
+            "guid": "e4305c13-89d4-4e20-b7d8-b2d8969d0047",
+            "id": "20",
+            "name": "BAPBAP - CLOSED BETA",
+            "show_icon": false,
+            "source": "sync",
+            "type": "url",
+            "url": "https://bapbap.gg/",
+            "visit_count": 0
+         }, {
+            "date_added": "13316610093965041",
+            "date_last_used": "0",
+            "guid": "941cbf52-ab2d-4a68-897b-dc3c90aa8e12",
+            "id": "21",
+            "name": "DỊCH THUẬT sang tiếng Anh, tiếng Tây Ban Nha, tiếng Pháp và hơn thế nữa với Cambridge",
+            "show_icon": false,
+            "source": "sync",
+            "type": "url",
+            "url": "https://dictionary.cambridge.org/vi/translate/",
+            "visit_count": 0
+         }, {
+            "date_added": "13316877495913885",
+            "date_last_used": "0",
+            "guid": "8813df32-0da4-4a90-b22c-b1893ba50afc",
+            "id": "22",
+            "name": "Game Jolt - Share your creations",
+            "show_icon": false,
+            "source": "sync",
+            "type": "url",
+            "url": "https://gamejolt.com/",
+            "visit_count": 0
+         }, {
+            "date_added": "13316877932102073",
+            "date_last_used": "0",
+            "guid": "100c537d-5ede-439d-bb45-d52440c0eebd",
+            "id": "23",
+            "name": "Tải về miễn phí Trò chơi - Phần mềm và ứng dụng",
+            "show_icon": false,
+            "source": "sync",
+            "type": "url",
+            "url": "https://www.softonic.vn/windows/tr%C3%B2-ch%C6%A1i",
+            "visit_count": 0
+         }, {
+            "date_added": "13329239742265297",
+            "date_last_used": "0",
+            "guid": "5d6883af-993a-4588-977c-e9ece9225250",
+            "id": "24",
+            "name": "OverAPI.com | Collecting all the cheat sheets",
+            "show_icon": false,
+            "source": "sync",
+            "type": "url",
+            "url": "https://overapi.com/",
+            "visit_count": 0
+         }, {
+            "date_added": "13329278041704935",
+            "date_last_used": "0",
+            "guid": "b956304a-f183-41dc-92b0-140ca26bd41f",
+            "id": "25",
+            "name": "visualising data structures and algorithms through animation - VisuAlgo",
+            "show_icon": false,
+            "source": "sync",
+            "type": "url",
+            "url": "https://visualgo.net/en",
+            "visit_count": 0
+         }, {
+            "date_added": "13331394356128515",
+            "date_last_used": "0",
+            "guid": "6fe4ae6f-774d-437b-8b63-f7179c942d21",
+            "id": "26",
+            "name": "DANH SÁCH THI_SV - Google Drive",
+            "show_icon": false,
+            "source": "sync",
+            "type": "url",
+            "url": "https://drive.google.com/drive/folders/1ZKdaGGnD5qeQvtIKPU_oVpP90_fLwQrF",
+            "visit_count": 0
+         }, {
+            "date_added": "13331709655418817",
+            "date_last_used": "0",
+            "guid": "13b012fb-ad11-45e0-b4a5-a1a1cef4aa90",
+            "id": "27",
+            "name": "VisBug - Cửa hàng Chrome trực tuyến",
+            "show_icon": false,
+            "source": "sync",
+            "type": "url",
+            "url": "https://chrome.google.com/webstore/detail/visbug/cdockenadnadldjbbgcallicgledbeoc/related",
+            "visit_count": 0
+         }, {
+            "date_added": "13335068239746751",
+            "date_last_used": "0",
+            "guid": "94833ccd-38f3-4a1a-a203-9db4a085003d",
+            "id": "28",
+            "name": "HP2_Cuối kì - Google Tài liệu",
+            "show_icon": false,
+            "source": "sync",
+            "type": "url",
+            "url": "https://docs.google.com/document/d/1DAsKK45FkiFCpK75UVIqhIld3WB619NE/edit",
+            "visit_count": 0
+         }, {
+            "date_added": "13336489855853716",
+            "date_last_used": "0",
+            "guid": "74b175b5-fa7e-4dee-8744-70a3051bd785",
+            "id": "29",
+            "name": "BBC Learning English - Course: English My Way / Unit 1 / Session 1 / Activity 2",
+            "show_icon": false,
+            "source": "sync",
+            "type": "url",
+            "url": "https://www.bbc.co.uk/learningenglish/english/course/emw/unit-1/session-1/activity-2",
+            "visit_count": 0
+         }, {
+            "date_added": "13336489875005236",
+            "date_last_used": "0",
+            "guid": "9335419f-1c90-4509-be60-bf899d9aefcb",
+            "id": "30",
+            "name": "Học cách trở thành một nhà phát triển C++ hiện đại",
+            "show_icon": false,
+            "source": "sync",
+            "type": "url",
+            "url": "https://roadmap.sh/cpp",
+            "visit_count": 0
+         }, {
+            "date_added": "13337873831374441",
+            "date_last_used": "0",
+            "guid": "3c0c361b-d30e-4bbc-9abb-9cd87c6b0c02",
+            "id": "31",
+            "name": "Cách Cầm Đàn Đúng Cách - Hướng Dẫn Từ A đến Z | amnhacvietnam.vn - Âm nhạc Việt Nam",
+            "show_icon": false,
+            "source": "sync",
+            "type": "url",
+            "url": "https://amnhacvietnam.vn/cach-cam-dan-dung-cach-huong-dan-tu-a-den-z-amnhacvietnam-vn/",
+            "visit_count": 0
+         }, {
+            "date_added": "13344164697791220",
+            "date_last_used": "0",
+            "guid": "7042a34b-45df-4c33-999c-ca7c4b80c4d1",
+            "id": "32",
+            "meta_info": {
+               "power_bookmark_meta": ""
+            },
+            "name": "Duolingo - Cách học Tiếng Anh tốt nhất thế giới",
+            "show_icon": false,
+            "source": "sync",
+            "type": "url",
+            "url": "https://www.duolingo.com/lesson",
+            "visit_count": 0
+         } ],
+         "date_added": "13406362835618656",
+         "date_last_used": "0",
+         "date_modified": "13344164697791220",
+         "guid": "0bc5d13f-2cba-5d74-951f-3f233fe6c908",
+         "id": "1",
+         "name": "Favorites bar",
+         "source": "unknown",
+         "type": "folder"
+      },
+      "other": {
+         "children": [  ],
+         "date_added": "13406362835618656",
+         "date_last_used": "0",
+         "date_modified": "0",
+         "guid": "82b081ec-3dd3-529c-8475-ab6c344590dd",
+         "id": "2",
+         "name": "Other favorites",
+         "source": "unknown",
+         "type": "folder"
+      },
+      "synced": {
+         "children": [  ],
+         "date_added": "13406362835618656",
+         "date_last_used": "0",
+         "date_modified": "0",
+         "guid": "4cf2e351-0e85-532b-bb37-df045d8f8d0f",
+         "id": "3",
+         "name": "Mobile favorites",
+         "source": "unknown",
+         "type": "folder"
+      }
+   },
+   "sync_metadata": "CkEKHgiIgQISCIf+wziaAQAAKg4QABgBIAAoBjAAOABAABIAKhhLQnFqUU5FMjc5dGQrQUFXTkh4NENnPT1IA6AGDBK1AQggErABChxvSCtiZ0xNNjVoUFFhc2FpUm0zWVpEZ3lvL289EiQ3MDQyYTM0Yi00NWRmLTRjMzMtOTk5Yy1jYTdjNGI4MGM0ZDEYACAAKAAwyOPv67sxOMfl7+u7MUDH5e/ruzFKHGVraHU5Y3NuRlZRSmpLWVhTbzhTZ2U3a1pqST1aJyIl/////wAAAAT9VTg4d2pUR1FoT2VvSE1veDZHa3FqR2prbjRzPWUw+RcOwj4CYAUStQEIHxKwAQocSFZna2pxeWUzRkVkSHkyUGpYT3pwdkREYnZZPRIkM2MwYzM2MWItZDMwZS00YmJjLTlhYmItOWNkODdjNmIwYzAyGAAgACgAMN7vk7SkMTjj8pO0pDFA4/KTtKQxShxYaTVWTGVxRFFoeFBxdFRhOEgycXRqblBVUjA9WiciJf////8AAAAE+jZSVVJDQ1lSN1g1QlEzaFRsSUtWQmNGMktNND1leyutSMI+AmAFErUBCB4SsAEKHHlqUFgzNVdKODJ0YnFPTFRDQ3FDYjNUZXg4az0SJDkzMzU0MTlmLTFjOTAtNDUwOS1iZTYwLWJmODk5ZDlhZWZjYhgAIAAoADDk552gnzE46eidoJ8xQOnonaCfMUocYlBneTMxam0veE9qL2hXaFNKUkZDYk5iVVkwPVonIiX/////AAAABPVvTkhTeWJ1N29jamdtd245R0NSb2xpTU1JRWM9ZfjklVPCPgJgBRK1AQgdErABChw2cThkbDFvUlhLVDY4NFZwRTVvaWhRWWJGN1k9EiQ3NGIxNzViNS1mYTdlLTRkZWUtODc0NC03MGEzMDUxYmQ3ODUYACAAKAAwsNOcoJ8xOOXUnKCfMUDl1JygnzFKHDNLUW5UMEs5WHZnYzNnMHhZalBOQm5tN2F6QT1aJyIl/////wAAAATrZ1ozN1l6bWs3NWR0OXdFRHhodXBnVWp2ZE1BPWVSuSqtwj4CYAUStAEIGRKvAQocUjZibkZyZ2tuZHBIcm4zYkZKV3VCRTE2U1NrPRIkYjk1NjMwNGEtZjE4My00MWRjLTkyYjAtMTQwY2EyNmJkNDFmGAAgACgAMIW6rrGEMTizuq6xhDFAs7qusYQxShxSZW5CWXBvTVFOTVJZcVorTjhUb1JrUVdQazg9WiYiJP////8AAAAER0xXOStkd2ZHZ0Z6c2ZzR1JnSEpaRThsbFljPWV89HUJwj4CYAUStQEIHBKwAQocUUlFcGs3R1E3NG9KS0J0U0h3ZUVDZ1BHKzBNPRIkOTQ4MzNjY2QtMzhmMy00YTFhLWEyMDMtOWRiNGEwODUwMDNkGAAgACgAMKOUrPqZMTjLlaz6mTFAy5Ws+pkxShxFb3RtUFdrTjRnVTRlUmQwUW4rOC9Ob1FleWs9WiciJf////8AAAAE1mhaY2NJN1gxWW55UjQrT1c4MER5a1hiVElnVT1l1UdNNMI+AmAFEq8BCA8SqgEKHGFtMm8zaEoyT283dE1pdnRubU5hVGJLTDJBOD0SJDdiMWYyOTJhLWQ1YTktNGRiYS1iZTBmLTY2OWFkNDNmZWYzYxgAIAAoADDyq6vvgzE49q2r74MxQPatq++DMUocd0hUQWZOeU81eFhGb2JaUkRsc2xpSHBNbk1nPVohIh////1ES2p0azBwZEVVc2NvQlVPRldGNGh0S0I5M1E9ZVBo8dvCPgJgBRKwAQgYEqsBChwvNWoyeUdkWVhwd0pzZ3orU1pyaHU5RjRvN009EiQ1ZDY4ODNhZi05OTNhLTQ1ODgtOTc3Yy1lOWVjZTkyMjUyNTAYACAAKAAwzfCMn4QxOIXxjJ+EMUCF8YyfhDFKHE5WOVdCYnIwZWM1bmwvNEhwRWw2SGhPUS9OVT1aIiIg/////nJwSnoxRlAwUE1HR1pEb3lnTG1oZWQzWWFKcz1lhc08w8I+AmAFErABCBQSqwEKHG85c2IxY3dwZXRNMXh3cWsvRDlpVS9aT0NDWT0SJGU0MzA1YzEzLTg5ZDQtNGUyMC1iN2Q4LWIyZDg5NjlkMDA0NxgAIAAoADD5q6vvgzE4vK+r74MxQLyvq++DMUocTHlxU3h2MUVhY0pxbkNJby9FQmdDSndlclBVPVoiIiD////ualFENEdZbHpFT29obytMeUxMclZ1MjEwRnk4PWWa9OYpwj4CYAUSsAEIFhKrAQocU0hsZVhiVnlWTHpQZWk5UG9pWTZyeDdLN0tJPRIkODgxM2RmMzItMGRhNC00YTkwLWIyMmMtYjE4OTNiYTUwYWZjGAAgACgAMPirq++DMTilr6vvgzFApa+r74MxShwvVUVaYlllbENuTFlRWVN3RFczSjdWQ1k1T1E9WiIiIP////toMU5lM0lzSStaNG1HMDJGRVFZSldSMEZxK2M9ZYjGfzjCPgJgBRKvAQgREqoBChxXMk1aZ0xic2kvZ1dua2xobWlyWmh1aUtsSVk9EiQ4ZmVjYzUzOC1lNWQ3LTQzMjUtYjNjNy1iZGRkYjhjNzA1MDgYACAAKAAw9Kur74MxOMWuq++DMUDFrqvvgzFKHHpsOTlzbWNMWFF0WDlMSnVzVjI5T1lYWUcwST1aISIf////dnJhSnFXdURPYjM4WG53Nlgvd1J1UlRHeW9vPWW0ZhPUwj4CYAUSsAEIFRKrAQocM2dtRWkzTzlrYTRXR1hGdEg5cGNYbCszbE9nPRIkOTQxY2JmNTItYWIyZC00YTY4LTg5N2ItZGMzYzkwYWE4ZTEyGAAgACgAMPqrq++DMTjUr6vvgzFA1K+r74MxShxlVTlnV0Uwby9ab0pYU0VVNlFDN1ZaWFVDQlE9WiIiIP////dpMU42bEY1K2ZyVUFtWDJhNU4vMnlZeXF0R1U9ZSdre6rCPgJgBRKOAQgCEokBChxZY1NUb252RVNQd3FDczRMMmNyVmh2NjhMOTg9EiQyNDA5NGQ2ZS1hM2QxLTUxNzUtODIyZC1hMWNjMmE4MWQ0MjEYACAAKAAwlsi00cowOOPKtNHKMEDjyrTRyjBKHG9QVmtod0JSYlY2NUtDV1IyK0lPTkhXb091OD1aAGUAAAAAwj4CYAASrwEIEBKqAQocT2hFNXRzL0dsQXpKY2dlUmM2SUFWTzkxSFowPRIkYzAzMDk4MjMtNzA1OS00MjFjLWJjNGQtMjhhMWU3ZTIxOGI2GAAgACgAMLb2mJe2MTiLravvgzFAi62r74MxShxhNEJ2U3BKa0NWYjVmVWJOV1IrTzFMbGRKK0E9WiEiH////ldUbEZZSVp4Smh5cmdEUk5ySUNHSHR3OWpNOD1l/RVPDsI+AmAFEq8BCA4SqgEKHEwzNnQrWHp0bTBENVhUOEptYlVPQmJtTXh6dz0SJDNlNzBiYjRmLTA3YTEtNGEzMy1hYWE5LWZmOTNhYTgyMWJkORgAIAAoADDsxI6xxzE4pK2r74MxQKStq++DMUocdmJqT1U2d2ZPaDFQWDhGc1pIczNzTXBDZ3MwPVohIh////tTWUdGWmVGYWMyYmxDbmNNRndGUXVEMXpYYlE9ZQZyUqjCPgJgBRKwAQgXEqsBChxLcjNRcFltcmFiV0c5dlBKeUJMT3NBUmNQVHM9EiQxMDBjNTM3ZC01ZWRlLTQzOWQtYmI0NS1kNTI0NDBjMGVlYmQYACAAKAAw9aur74MxON+uq++DMUDfrqvvgzFKHGV3RUNRQ1FZTGNxaFEzZTQ3b0J1VzNCTkFBUT1aIiIg/////WFPQzkzRmFlOU9FMUNlbThkaEdLNDlWTWZyST1l2DlyIcI+AmAFEq8BCA0SqgEKHGJMOWJTWjJkNDRiK1RKZ0JzaEU3L1R5K2ZIMD0SJGJhMTM5MDdkLWM5MDQtNGExOS04NTMyLWVlMTg0YjJhZDFhYxgAIAAoADD3q6vvgzE4j6+r74MxQI+vq++DMUoccCtGRzF2d1ZyY0lSb3NPRTdvMGoyazh6eDBVPVohIh////c5MG4rQ2JLVFd6SG9wUW8wOHJsaXZjUFJyQUk9ZT6yM+jCPgJgBRK0AQgaEq8BChxKekk0Qy9OTXY2cDFCMGZNVHk4cFdIWmduc289EiQ2ZmU0YWU2Zi03NzRkLTQzN2ItOGI2My1mNzE3OWM5NDJkMjEYACAAKAAw3Pu/oowxOOj8v6KMMUDo/L+ijDFKHDdoT3VjYU9wV1NxMnZ1NUVGelRxeEtIc1FKTT1aJiIk/////wAAAARZek1UYTFsNmZTYjl5WVVGOGtxNEF3K3ZHWTA9ZfqR3tvCPgJgBRKtAQgHEqgBChxSem1BcFpqOXRNL3ZJWExTR3ZKTkVOcTRaZk09EiQ3YWVmODRjNS0xYjk1LTRiNWEtYTBjYy1kZTk4MWUwNTcwOTkYACAAKAAwzt79qeUwOOSwk6LjMEDksJOi4zBKHHh6aW5vd0IzN05McmZoWGlEeFRSSUVJdjNrQT1aHyId6klmTmdEZTVLNW51NkE5a3M1NUhVNlovM2p6bz1ltszQwMI+AmAFErUBCBsSsAEKHGZqdUFFZEFQV2lvd2l5SHdEdnBZN2k1czUzRT0SJDEzYjAxMmZiLWFkMTEtNDVlMC1iNGE1LWExYTFjZWY0YWE5MBgAIAAoADCMtey4jTE4tpvsuI0xQLab7LiNMUocaGYwc25nSmg0UGt6dzk5UkdaSmlxNkpWbTRRPVonIiX/////AAAABKxOZlVPaTZWaWJ4T2JwUS9HVFhYWEpIZnBTY3M9ZQAfR1vCPgJgBRKvAQgKEqoBChxTRk1GaXlJY2gxeFkxd1NiNE5yUHJtNW9iOUE9EiQxODE1MTZkZC0wYzNjLTQ1YmUtODJjYi1hNmI1N2Q1MmZmODIYACAAKAAw3smagoIxOJLKmoKCMUCSypqCgjFKHFNnN1RtWmxBbTZqOElXSnlIQ0tEYTcyMlJLZz1aISIf//+8RUlTaEQ1a0F1bGNEMFV6enp6SGxySysyaWVBPWWmAhozwj4CYAUSrQEIBhKoAQocaVJBV09kQksrZE9SNmg3cDUxblg0dndLc0pFPRIkNmQzOThmMWUtY2Y0Yi00NjRmLTg1M2YtZmU4NzZlOGVjMjc4GAAgACgAMNHe/anlMDif9LeT4TBAn/S3k+EwShxEQkVTU3hlUHdvWk0rMXFwclJ0TFlLdy8zZmM9Wh8iHahLT1pydVB2Qzg0aHJ2TzUxdHBPOXBEdlBMRkU9ZZ1PnD3CPgJgBRKwAQgSEqsBChxuOWErMmlsQ0N1MmVLOE5hTUROUlptaTdIcEU9EiRiMDdjM2QwMi05Yjk1LTQxMGMtOGU3ZC00MDYzNGRkZmIxOWIYACAAKAAw8aur74MxOM2tq++DMUDNravvgzFKHGE5S1E2WXJXdk9QVWRrM0dnbkc3SkRvTFFNdz1aIiIg////u3NpckxvMjAvL2p0RFk2dTkwYU80anJDTEtzOD1l23xVucI+AmAFEq0BCAgSqAEKHHV2d1F3Y2F3a3Q5T3htQ2xrZ3hyNThiV1lkYz0SJGY1M2Q3ZWRhLTMzYmUtNGIxZS1hY2RlLWEzNTQxZDBmOWQ4ZBgAIAAoADDd3v2p5TA4iYv0keQwQImL9JHkMEocR0Rzb3EyY3kxak9IMmZiTGtJRHdYU2FkTFNrPVofIh31MzNkeEYybmptVXlHZUhFbCt0dWFZdlJaWFFBPWWzR1towj4CYAUSrwEIDBKqAQocR2o3bGtkeWk0U05WSmdaWHErd0laT1JNRzd3PRIkOTJhMDUxMjAtNzZhYS00ZjJmLThjZWEtMjNmZGMxZmFlOWI5GAAgACgAMPOrq++DMTiWrqvvgzFAlq6r74MxShx2Zlk4ZWtHejBkT1ErV3UvT2YzZmZpa3l6NmM9WiEiH///72dxOFJ3azlYdVJWUlRhOXVLNHBwZStqMm1URT1lNiTYa8I+AmAFEq4BCAkSqQEKHDhUVEREWW1Ba3JPQXp4VjZjYks4RzFZNldCRT0SJGEyYTAzMzVlLTNhZjMtNGFjNS04ZjcwLTg0YzRkYTMxOTViNxgAIAAoADCb6JD9jDE43d/9qeUwQN3f/anlMEocb2h4UVBabjZKaUh3MHhGdXJaNElEcGpESThzPVogIh7//3ludzN1blRZRnFyTnE1V0hIYWxsY1J3OXlRVT1l6f69BMI+AmAFErABCBMSqwEKHGpOZXg1b3JQeE11b1QxVnQxQ0c5elR5SGZlTT0SJDI1YWFhMWU5LWZiNzgtNDk5Zi1hNTUwLWE3ZjE0MDcxNGI3MRgAIAAoADD2q6vvgzE4+K6r74MxQPiuq++DMUocRkt4RUQrYkIwVHJOSHFEN0RRQ2QzN2tsVmFRPVoiIiD////dVGhaMS85VW04M21qV3puTXNTOHY0dTVISWwwPWVSAPGywj4CYAUSjgEIARKJAQoceXhKLzZmdmtlY3I3a3A1RVF6QjR0V0xwZGJFPRIkNDUxN2EyY2QtNzIwNC01YzY2LTk4ZGQtNjI2ODE3Yjk2YWJhGAAgACgAMJXItNHKMDjEyrTRyjBAxMq00cowShxhUkNXTGdoRjliNUlucUtJRHZ1Si9qdlFrRmM9WgBlAAAAAMI+AmAAEq8BCAsSqgEKHDVkWlVINEZ3VkJIREEydmkvL2QxbmFma252bz0SJGRkOGYyNjUxLTNiMmEtNGY0My04ZGY5LTE4ZjMwZjNiYmFlZBgAIAAoADDuq6vvgzE4vqyr74MxQL6sq++DMUocTWZ1QzBhc25Ib01jVFVZZmdOSksrclJxcXRzPVohIh///95RR1JNWWd2K2k2OEhQZTNUNkxoSHN6TStqd0E9Zc91jknCPgJgBRKOAQgDEokBChxuamdEdTg4ZUNydlhwODZwRDdmSEdjcUZwODg9EiRmOGIwNzVlMC0zMDBkLTUwMTUtODUyMS0wZmU0NjBiODk3OGIYACAAKAAwm8i00cowOO/LtNHKMEDvy7TRyjBKHHl6TkIwMWNuNTRBN2NSVTB1VCsvUGdtVHRVbz1aAGUAAAAAwj4CYAAwADgA",
+   "version": 1
+}
